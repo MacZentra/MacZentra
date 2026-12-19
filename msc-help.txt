@@ -22,6 +22,8 @@ COMMANDS
       Scan (and with --apply, clean) user caches, logs and old installers
   protect [list | add <dir> | remove <dir>]
       Manage folders every scan and cleanup skips
+  protect worktrees [status | on | off]
+      Show or save "Also protect linked Git worktrees" (on by default)
   monitor
       Live CPU, memory, network, battery, top processes, battery and disk health
   snapshots
@@ -32,6 +34,10 @@ COMMANDS
       Show whether a Pro license is active on this Mac
   help
       Show this help
+
+GLOBAL OPTIONS
+  --protect-linked-worktrees | --no-protect-linked-worktrees
+      Protect (or don't) linked worktrees of protected Git repos for this run only
 
 All deletions move items to the macOS Trash (recoverable).
 
