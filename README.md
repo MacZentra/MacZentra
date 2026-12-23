@@ -1,6 +1,6 @@
 # MacZentra
 
-**A fast, native storage analyzer and cleaner for Mac.** See what is filling your disk, then clean it up safely. Everything you remove goes to the Trash, so you can always put it back.
+**A fast, native storage analyzer and cleaner for Mac.** See what is filling your disk, then clean it up safely. Files you remove go to the Trash first, so you can restore them until it is emptied. Emptying it (Smart Care does this too), deleting snapshots and clearing the system simulator cache are permanent.
 
 [Website](https://maczentra.com/) · [Download](https://maczentra.com/) · [CLI reference](docs/MSC_CLI.md) · [msc-help.txt](msc-help.txt)
 
@@ -26,7 +26,7 @@ MacZentra is signed and notarized by Apple, and it updates itself. Requires macO
 - **Alerts:** a menu-bar agent warns you when free disk space drops below your threshold (10% by default), and can warn when CPU or memory stay high. Optional live "CPU · RAM" readout in the menu bar.
 - **Scheduled cleanup:** run a cleanup daily, weekly or monthly. It runs in the background via macOS `launchd`, even when the app is closed, and notifies you when done.
 - **Protected folders:** choose folders that every scan and cleanup skips.
-- **Safety first:** a built-in guard refuses macOS system folders, and deletions use the Trash.
+- **Safety first:** a built-in guard refuses macOS system folders, and files you remove go to the Trash first.
 
 ## Command line (Pro)
 
